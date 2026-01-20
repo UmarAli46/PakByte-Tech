@@ -805,3 +805,107 @@ body{
     font-size: 1rem;
   }
 }
+/* --- LAPTOP / DESKTOP (Default) --- */
+.menu-toggle {
+    display: none; /* Hide hamburger on laptop */
+}
+
+/* --- MOBILE & TABLET (Max-width: 768px) --- */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 10px 5%;
+    }
+
+    .logo img {
+        width: 180px; /* Smaller logo for mobile */
+    }
+
+    /* Hide the standard horizontal links */
+    .nav-links {
+        position: fixed;
+        right: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: #ffffff;
+        width: 100%;
+        height: calc(100vh - 70px);
+        text-align: center;
+        transition: 0.4s ease-in-out;
+        box-shadow: 0 10px 10px rgba(0,0,0,0.05);
+        padding-top: 40px;
+        z-index: 999;
+    }
+
+    /* When menu is toggled open */
+    .nav-links.nav-active {
+        right: 0;
+    }
+
+    .nav-links li {
+        margin: 25px 0;
+    }
+
+    /* Hamburger Styling */
+    .menu-toggle {
+        display: block;
+        cursor: pointer;
+        order: 2;
+    }
+
+    .bar {
+        display: block;
+        width: 25px;
+        height: 3px;
+        margin: 5px auto;
+        transition: all 0.3s ease-in-out;
+        background-color: #333;
+    }
+
+    /* Hamburger Animation to 'X' */
+    .menu-toggle.active .bar:nth-child(2) { opacity: 0; }
+    .menu-toggle.active .bar:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    .menu-toggle.active .bar:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+    /* Layout Changes: Product Grid */
+    .product-grid {
+        grid-template-columns: repeat(1, 1fr); /* 1 item per row on mobile */
+        padding: 10px;
+    }
+
+    .product-card {
+        width: 90%; /* Take full width minus margins */
+        margin: 10px auto;
+    }
+
+    /* Deals Grid for Mobile */
+    .deals-grid {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+
+    /* Cart Item: Stack elements vertically */
+    .cart-item {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .cart-item p {
+        margin-left: 0;
+    }
+
+    .cart-item input {
+        width: 100%; /* Full width inputs for easier typing */
+    }
+}
+
+/* --- TABLETS (Between 769px and 1024px) --- */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 items per row */
+    }
+    
+    .nav-links {
+        gap: 15px;
+    }
+}
