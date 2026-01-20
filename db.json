@@ -1,0 +1,272 @@
+{
+  "products": [
+  {
+    "id": 1,
+    "title": "MacBook Pro M3 Max - 14-inch Space Black",
+    "price": 3199.99,
+    "description": "The most advanced chip for a personal computer. Featuring a 14-core CPU and 30-core GPU, this machine is built for developers, video editors, and power users.",
+    "category": "computing-devices",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1000&auto=format&fit=crop",
+    "rating": {
+      "rate": 4.9,
+      "count": 450
+    }
+  },
+  {
+    "id": 2,
+    "title": "Logitech G Pro X Mechanical Keyboard",
+    "price": 129.00,
+    "description": "Pro-grade mechanical gaming keyboard featuring swappable GX Blue Clicky switches. Built with and for pro athletes for competition-level performance.",
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?q=80&w=1000&auto=format&fit=crop",
+    "rating": {
+      "rate": 4.7,
+      "count": 890
+    }
+  },
+  {
+    "id": 3,
+    "title": "Dell UltraSharp 32 4K USB-C Hub Monitor",
+    "price": 749.50,
+    "description": "Experience outstanding color and superior screen performance with this 31.5-inch 4K monitor. Features extensive connectivity options including RJ45 and USB-C.",
+    "category": "component-hardware",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?q=80&w=1000&auto=format&fit=crop",
+    "rating": {
+      "rate": 4.5,
+      "count": 210
+    }
+  },
+  {
+    "id": 4,
+    "title": "Razer DeathAdder V3 Pro Wireless Mouse",
+    "price": 149.99,
+    "description": "Ultra-lightweight wireless ergonomic gaming mouse. 63g mid-to-large design with 30K DPI optical sensor for extreme precision.",
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?q=80&w=1000&auto=format&fit=crop",
+    "rating": {
+      "rate": 4.8,
+      "count": 1200
+    }
+  },
+  {
+    "id": 5,
+    "title": "Samsung T7 Shield 2TB Portable SSD",
+    "price": 165.00,
+    "description": "Rugged, fast, and compact. The T7 Shield gives you superior performance on the go, even in challenging environmental conditions with IP65 rating.",
+    "category": "component-hardware",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT37drgErOppTNkQL8cw0orZFZLrO8Rr9bqoA&s",
+    "rating": {
+      "rate": 4.6,
+      "count": 340
+    }
+  },
+  {
+    "id": 6,
+    "title": "ASUS ROG Zephyrus G14 Gaming Laptop",
+    "price": 1599.99,
+    "description": "14-inch 120Hz PANTONE Validated Display, GeForce RTX 4060, AMD Ryzen 9. The ultimate compact gaming powerhouse with AniMe Matrix LED lid.",
+    "category": "computing-devices",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.8, "count": 320 }
+  },
+  {
+    "id": 7,
+    "title": "Microsoft Surface Laptop 5",
+    "price": 999.00,
+    "description": "Sleek and portable 13.5” touchscreen laptop. Lightning-fast performance powered by 12th Gen Intel® Core™ i5/i7 processors.",
+    "category": "computing-devices",
+    "image": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.4, "count": 150 }
+  },
+  {
+    "id": 8,
+    "title": "Sony WH-1000XM5 Noise Canceling Headphones",
+    "price": 398.00,
+    "description": "Industry-leading noise cancellation with two processors controlling 8 microphones. Exceptional sound quality and crystal clear hands-free calling.",
+    "category": "audio-devices",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.9, "count": 2100 }
+  },
+  {
+    "id": 9,
+    "title": "Keychron Q1 QMK Custom Mechanical Keyboard",
+    "price": 169.00,
+    "description": "A fully customizable 75% layout mechanical keyboard. CNC aluminum body, hot-swappable switches, and south-facing RGB for premium lighting.",
+    "category": "Accessories",
+    "image": "https://cdn.shopify.com/s/files/1/0059/0630/1017/t/5/assets/keychronq1v2custommechanicalkeyboard8-1658373808781.jpg?v=1658373856",
+    "rating": { "rate": 4.7, "count": 420 }
+  },
+  {
+    "id": 10,
+    "title": "Apple Studio Display - 27-inch 5K",
+    "price": 1599.00,
+    "description": "Standard glass with Tilt-adjustable stand. 12MP Ultra Wide camera with Center Stage. Three microphones and six-speaker sound system with Spatial Audio.",
+    "category": "component-hardware",
+    "image": "https://talkingtechandaudio.com/wp-content/uploads/2022/11/IMG_0980.jpg",
+    "rating": { "rate": 4.6, "count": 88 }
+  },
+  {
+    "id": 11,
+    "title": "Razer Blade 16 Gaming Laptop",
+    "price": 2999.99,
+    "description": "NVIDIA GeForce RTX 4080 Graphics, Intel Core i9-13950X, 16” Dual Mode Mini-LED Display. More power per cubic inch than any other laptop.",
+    "category": "computing-devices",
+    "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.9, "count": 130 }
+  },
+  {
+    "id": 12,
+    "title": "MX Master 3S Wireless Mouse",
+    "price": 99.99,
+    "description": "Ergonomic wireless mouse with MagSpeed scrolling and 8K DPI tracking on any surface, including glass. Quiet clicks for deep focus.",
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.8, "count": 3500 }
+  },
+  {
+    "id": 13,
+    "title": "Anker 737 Power Bank (PowerCore 24K)",
+    "price": 149.95,
+    "description": "Ultra-powerful 140W two-way charging. Smart digital display shows output and input power and estimated time for full charge.",
+    "category": "Accessories",
+    "image": "https://static01.galaxus.com/productimages/3/1/0/4/9/9/2/5/7/4/3/5/9/3/9/3/2/5/019a038a-504a-7184-b46e-6124489fca0c_720.jpeg",
+    "rating": { "rate": 4.5, "count": 670 }
+  },
+  {
+    "id": 14,
+    "title": "Google Pixel Watch 4 Finally Fixes Android's Smartwatch",
+    "price": 699.99,
+    "description": "15 programmable LCD keys to control apps, tools and platforms. Interchangeable faceplates for customization. Perfect for creators.",
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1000",
+    "rating": { "rate": 4.8, "count": 940 }
+  },
+  {
+    "id": 15,
+    "title": "Western Digital 1TB WD_Black SN850X NVMe",
+    "price": 114.99,
+    "description": "PCIe Gen4 internal gaming SSD with heatsink. Speeds up to 7,300 MB/s. Optimized for top-tier gaming and high-performance builds.",
+    "category": "component-hardware",
+    "image": "https://images.unsplash.com/photo-1591405351990-4726e331f141?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.9, "count": 1205 }
+  },
+  {
+    "id": 16,
+    "title": "ASUS ZenScreen 15.6” Portable Monitor",
+    "price": 189.00,
+    "description": "Full HD IPS eye care portable monitor with USB-C and micro-HDMI ports. Ideal for dual-monitor setups on the go with laptops.",
+    "category": "component-hardware",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHAdiNyslbOmHYzZSlheNUEqEH9bF5cH4FoA&s",
+    "rating": { "rate": 4.3, "count": 210 }
+  },
+  {
+    "id": 17,
+    "title": "NVIDIA GeForce RTX 4090 Founders Edition",
+    "price": 1599.99,
+    "description": "The ultimate GeForce GPU. It brings an enormous leap in performance, efficiency, and AI-powered graphics with DLSS 3.",
+    "category": "Components",
+    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 5.0, "count": 95 }
+  },
+  {
+    "id": 18,
+    "title": "TP-Link Archer BE800 | BE19000 Tri-Band Wi-Fi 7 Router",
+    "price": 599.99,
+    "description": "Experience the next generation of Wi-Fi with 19 Gbps speeds and 10G ports. Connect over 100 devices with ultra-low latency.",
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.6, "count": 140 }
+  },
+  {
+    "id": 19,
+    "title": "SteelSeries Arctis Nova Pro Wireless",
+    "price": 349.99,
+    "description": "Premium Hi-Res Audio drivers and Active Noise Cancellation. Simultaneous 2.4GHz and Bluetooth allow game and mobile audio mixing.",
+    "category": "audio-devices",
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.7, "count": 580 }
+  },
+  {
+    "id": 20,
+    "title": "Blue Yeti USB Microphone - Blackout",
+    "price": 129.00,
+    "description": "Professional USB microphone for recording, streaming, and podcasting. Four pickup patterns offer incredible flexibility for creators.",
+    "category": "audio-devices",
+    "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.8, "count": 12400 }
+  },
+  {
+    "id": 21,
+    "title": "CalDigit TS4 Thunderbolt 4 Dock",
+    "price": 399.95,
+    "description": "The king of docking stations. 18 ports of connectivity including 98W Charging, SD 4.0, and 2.5GbE for pro workstations.",
+    "category": "Accessories",
+    "image": "https://www.thunderbolttechnology.net/sites/default/files/TS4_Thunderbolt-4-Dock_Scene%203_1920px.jpg",
+    "rating": { "rate": 4.9, "count": 310 }
+  },
+  {
+    "id": 22,
+    "title": "Logitech C920s Pro HD Webcam",
+    "price": 69.99,
+    "description": "Full HD 1080p video calling and recording with privacy shutter. Dual mics for stereo audio and automatic light correction.",
+    "category": "Accessories",
+    "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/e4cebead-521e-436d-b072-d969486549f9.jpg;maxHeight=1920;maxWidth=900?format=webp",
+    "rating": { "rate": 4.6, "count": 45000 }
+  },
+  {
+    "id": 23,
+    "title": "Secretlab TITAN Evo Gaming Chair",
+    "price": 549.00,
+    "description": "The gold standard of gaming chairs. Features 4-way L-ADAPT™ lumbar support and magnetic memory foam head pillow.",
+    "category": "Accessories",
+    "image": "https://blog.secretlab.co/stories/domidul/uploads/2023/12/23_TITAN-Evo-Lite_Blog_Main-1.jpg",
+    "rating": { "rate": 4.8, "count": 15600 }
+  },
+  {
+    "id": 24,
+    "title": "Lian Li PC-O11 Dynamic EVO Case",
+    "price": 169.99,
+    "description": "Mid-tower chassis with modular design and seamless tempered glass. Optimized for high-end water cooling and airflow.",
+    "category": "Components",
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.9, "count": 890 }
+  },
+  {
+    "id": 25,
+    "title": "HP OMEN 27qs Gaming Monitor",
+    "price": 429.99,
+    "description": "27-inch QHD 240Hz IPS Gaming Monitor. G-SYNC Compatible with ultra-fast response times for competitive esports.",
+    "category": "component-hardware",
+    "image": "https://images.unsplash.com/photo-1551645120-d70bfe84c826?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.7, "count": 115 }
+  },
+  {
+    "id": 26,
+    "title": "iPad Pro 12.9-inch (M2 Chip)",
+    "price": 1099.00,
+    "description": "Brilliant Liquid Retina XDR display with ProMotion, True Tone, and P3 wide color. Featuring the M2 chip for next-level performance and all-day battery life.",
+    "category": "computing-devices",
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.9, "count": 850 }
+  },
+  {
+    "id": 27,
+    "title": "Sony Alpha a7 IV Mirrorless Camera",
+    "price": 2498.00,
+    "description": "33MP Full-Frame Exmor R CMOS Sensor. Up to 10 fps shooting, ISO 100-51200, and 4K 60p video in 10-bit. The perfect tool for tech vloggers and photographers.",
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?q=80&w=1000&auto=format&fit=crop",
+    "rating": { "rate": 4.8, "count": 120 }
+  },
+  {
+    "id": 28,
+    "title": "Sonos Arc Premium Smart Soundbar",
+    "price": 899.00,
+    "description": "Bring all your entertainment to life with the extraordinary sound of Arc, featuring Dolby Atmos. Control it with your TV remote, voice, the Sonos app, and Apple AirPlay 2.",
+    "category": "audio-devices",
+    "image": "https://manuals.plus/wp-content/uploads/2025/01/SONOS-Arc-Ultra-Premium-Smart-Soundbar-featured.png",
+    "rating": { "rate": 4.7, "count": 430 }
+  }
+
+]
+}
